@@ -1,181 +1,181 @@
 ,title,price,rating,category,insert_date
-0,A Light in the Attic,51.77,3,Poetry,2026-12-13 06:43:37.737433
-1,Tipping the Velvet,53.74,1,Historical Fiction,2026-12-13 06:43:38.062376
-2,Soumission,50.10,1,Fiction,2026-12-13 06:43:38.446036
-3,Sharp Objects,47.82,4,Mystery,2026-12-13 06:43:39.031052
-4,Sapiens: A Brief History of Humankind,54.23,5,History,2026-12-13 06:43:39.414385
-5,The Requiem Red,22.65,1,Young Adult,2026-12-13 06:43:39.932773
-6,The Dirty Little Secrets of Getting Your Dream Job,33.34,4,Business,2026-12-13 06:43:40.331451
-7,"The Coming Woman: A Novel Based on the Life of the Infamous Feminist, Victoria Woodhull",17.93,3,Default,2026-12-13 06:43:40.728141
-8,The Boys in the Boat: Nine Americans and Their Epic Quest for Gold at the 1936 Berlin Olympics,22.60,4,Default,2026-12-13 06:43:41.059282
-9,The Black Maria,52.15,1,Poetry,2026-12-13 06:43:41.404316
-10,"Starving Hearts (Triangular Trade Trilogy, #1)",13.99,2,Default,2026-12-13 06:43:41.761331
-11,Shakespeare's Sonnets,20.66,4,Poetry,2026-12-13 06:43:42.104900
-12,Set Me Free,17.46,5,Young Adult,2026-12-13 06:43:42.528552
-13,Scott Pilgrim's Precious Little Life (Scott Pilgrim #1),52.29,5,Sequential Art,2026-12-13 06:43:42.938633
-14,Rip it Up and Start Again,35.02,5,Music,2026-12-13 06:43:43.290653
-15,"Our Band Could Be Your Life: Scenes from the American Indie Underground, 1981-1991",57.25,3,Music,2026-12-13 06:43:43.617988
-16,Olio,23.88,1,Poetry,2026-12-13 06:43:43.950225
-17,Mesaerion: The Best Science Fiction Stories 1800-1849,37.59,1,Science Fiction,2026-12-13 06:43:44.277261
-18,Libertarianism for Beginners,51.33,2,Politics,2026-12-13 06:43:44.626959
-19,It's Only the Himalayas,45.17,2,Travel,2026-12-13 06:43:44.974011
-20,In Her Wake,12.84,1,Thriller,2026-12-13 06:43:45.490478
-21,How Music Works,37.32,2,Music,2026-12-13 06:43:45.886912
-22,"Foolproof Preserving: A Guide to Small Batch Jams, Jellies, Pickles, Condiments, and More: A Foolproof Guide to Making Small Batch Jams, Jellies, Pickles, Condiments, and More",30.52,3,Food and Drink,2026-12-13 06:43:46.256993
-23,Chase Me (Paris Nights #2),25.27,5,Romance,2026-12-13 06:43:46.596351
-24,Black Dust,34.53,5,Romance,2026-12-13 06:43:46.928090
-25,Birdsong: A Story in Pictures,54.64,3,Childrens,2026-12-13 06:43:47.272423
-26,America's Cradle of Quarterbacks: Western Pennsylvania's Football Factory from Johnny Unitas to Joe Montana,22.50,3,Default,2026-12-13 06:43:47.617598
-27,Aladdin and His Wonderful Lamp,53.13,3,Default,2026-12-13 06:43:48.048942
-28,Worlds Elsewhere: Journeys Around Shakespeareâs Globe,40.30,5,Nonfiction,2026-12-13 06:43:48.451352
-29,Wall and Piece,44.18,4,Art,2026-12-13 06:43:48.786050
-30,The Four Agreements: A Practical Guide to Personal Freedom,17.66,5,Spirituality,2026-12-13 06:43:49.114715
-31,The Five Love Languages: How to Express Heartfelt Commitment to Your Mate,31.05,3,Nonfiction,2026-12-13 06:43:49.483932
-32,The Elephant Tree,23.82,5,Thriller,2026-12-13 06:43:49.814267
-33,The Bear and the Piano,36.89,1,Childrens,2026-12-13 06:43:50.157809
-34,Sophie's World,15.94,5,Philosophy,2026-12-13 06:43:50.518694
-35,Penny Maybe,33.29,3,Default,2026-12-13 06:43:50.856634
-36,Maude (1883-1993):She Grew Up with the country,18.02,2,Default,2026-12-13 06:43:51.230233
-37,"In a Dark, Dark Wood",19.63,1,Mystery,2026-12-13 06:43:51.578987
-38,Behind Closed Doors,52.22,4,Thriller,2026-12-13 06:43:51.923848
-39,You can't bury them all: Poems,33.63,2,Poetry,2026-12-13 06:43:52.267192
-40,Slow States of Collapse: Poems,57.31,3,Poetry,2026-12-13 06:43:53.235458
-41,Reasons to Stay Alive,26.41,2,Nonfiction,2026-12-13 06:43:53.565225
-42,Private Paris (Private #10),47.61,5,Fiction,2026-12-13 06:43:53.986203
-43,#HigherSelfie: Wake Up Your Life. Free Your Soul. Find Your Tribe.,23.11,5,Nonfiction,2026-12-13 06:43:54.333114
-44,Without Borders (Wanderlove #1),45.07,2,New Adult,2026-12-13 06:43:54.679088
-45,When We Collided,31.77,1,Contemporary,2026-12-13 06:43:55.009744
-46,"We Love You, Charlie Freeman",50.27,5,Fiction,2026-12-13 06:43:55.355710
-47,Untitled Collection: Sabbath Poems 2014,14.27,4,Poetry,2026-12-13 06:43:55.686316
-48,"Unseen City: The Majesty of Pigeons, the Discreet Charm of Snails & Other Wonders of the Urban Wilderness",44.18,4,Nonfiction,2026-12-13 06:43:56.182922
-49,Unicorn Tracks,18.78,3,Fantasy,2026-12-13 06:43:56.511877
-50,"Unbound: How Eight Technologies Made Us Human, Transformed Society, and Brought Our World to the Brink",25.52,1,History,2026-12-13 06:43:56.856292
-51,Tsubasa: WoRLD CHRoNiCLE 2 (Tsubasa WoRLD CHRoNiCLE #2),16.28,1,Sequential Art,2026-12-13 06:43:57.288297
-52,Throwing Rocks at the Google Bus: How Growth Became the Enemy of Prosperity,31.12,3,Nonfiction,2026-12-13 06:43:57.640262
-53,This One Summer,19.49,4,Sequential Art,2026-12-13 06:43:57.985163
-54,Thirst,17.27,5,Fiction,2026-12-13 06:43:58.330795
-55,The Torch Is Passed: A Harding Family Story,19.09,1,Add a comment,2026-12-13 06:43:58.681442
-56,The Secret of Dreadwillow Carse,56.13,1,Childrens,2026-12-13 06:43:59.039802
-57,"The Pioneer Woman Cooks: Dinnertime: Comfort Classics, Freezer Food, 16-Minute Meals, and Other Delicious Ways to Solve Supper!",56.41,1,Food and Drink,2026-12-13 06:43:59.378894
-58,The Past Never Ends,56.50,4,Mystery,2026-12-13 06:43:59.707708
-59,The Natural History of Us (The Fine Art of Pretending #2),45.22,3,Young Adult,2026-12-13 06:44:00.124422
-60,The Nameless City (The Nameless City #1),38.16,4,Sequential Art,2026-12-13 06:44:00.704376
-61,The Murder That Never Was (Forensic Instincts #5),54.11,3,Fiction,2026-12-13 06:44:01.305436
-62,The Most Perfect Thing: Inside (and Outside) a Bird's Egg,42.96,4,Science,2026-12-13 06:44:01.808110
-63,"The Mindfulness and Acceptance Workbook for Anxiety: A Guide to Breaking Free from Anxiety, Phobias, and Worry Using Acceptance and Commitment Therapy",23.89,4,Add a comment,2026-12-13 06:44:02.139378
-64,The Life-Changing Magic of Tidying Up: The Japanese Art of Decluttering and Organizing,16.77,3,Nonfiction,2026-12-13 06:44:02.513017
-65,"The Inefficiency Assassin: Time Management Tactics for Working Smarter, Not Longer",20.59,5,Default,2026-12-13 06:44:02.842820
-66,The Gutsy Girl: Escapades for Your Life of Epic Adventure,37.13,1,Nonfiction,2026-12-13 06:44:03.192291
-67,The Electric Pencil: Drawings from Inside State Hospital No. 3,56.06,1,Nonfiction,2026-12-13 06:44:03.520693
-68,The Death of Humanity: and the Case for Life,58.11,4,Philosophy,2026-12-13 06:44:03.866738
-69,"The Bulletproof Diet: Lose up to a Pound a Day, Reclaim Energy and Focus, Upgrade Your Life",49.05,3,Health,2026-12-13 06:44:04.232213
-70,The Art Forger,40.76,3,Add a comment,2026-12-13 06:44:04.562707
-71,The Age of Genius: The Seventeenth Century and the Birth of the Modern Mind,19.73,1,History,2026-12-13 06:44:04.949861
-72,The Activist's Tao Te Ching: Ancient Advice for a Modern Revolution,32.24,5,Spirituality,2026-12-13 06:44:05.289725
-73,Spark Joy: An Illustrated Master Class on the Art of Organizing and Tidying Up,41.83,4,Nonfiction,2026-12-13 06:44:05.709059
-74,Soul Reader,39.58,2,Default,2026-12-13 06:44:06.038463
-75,Security,39.25,2,Horror,2026-12-13 06:44:06.403383
-76,"Saga, Volume 6 (Saga (Collected Editions) #6)",25.02,3,Fantasy,2026-12-13 06:44:06.864622
-77,"Saga, Volume 5 (Saga (Collected Editions) #5)",51.04,2,Sequential Art,2026-12-13 06:44:07.384592
-78,Reskilling America: Learning to Labor in the Twenty-First Century,19.83,2,Nonfiction,2026-12-13 06:44:07.716955
-79,"Rat Queens, Vol. 3: Demons (Rat Queens (Collected Editions) #11-15)",50.40,3,Sequential Art,2026-12-13 06:44:08.180374
-80,"Princess Jellyfish 2-in-1 Omnibus, Vol. 01 (Princess Jellyfish 2-in-1 Omnibus #1)",13.61,5,Sequential Art,2026-12-13 06:44:08.675531
-81,Princess Between Worlds (Wide-Awake Princess #5),13.34,5,Fantasy,2026-12-13 06:44:09.020020
-82,"Pop Gun War, Volume 1: Gift",18.97,1,Sequential Art,2026-12-13 06:44:09.346624
-83,"Political Suicide: Missteps, Peccadilloes, Bad Calls, Backroom Hijinx, Sordid Pasts, Rotten Breaks, and Just Plain Dumb Mistakes in the Annals of American Politics",36.28,2,History,2026-12-13 06:44:09.676521
-84,Patience,10.16,3,Sequential Art,2026-12-13 06:44:10.062737
-85,"Outcast, Vol. 1: A Darkness Surrounds Him (Outcast #1)",15.44,4,Sequential Art,2026-12-13 06:44:10.550279
-86,orange: The Complete Collection 1 (orange: The Complete Collection #1),48.41,1,Sequential Art,2026-12-13 06:44:10.894938
-87,Online Marketing for Busy Authors: A Step-By-Step Guide,46.35,1,Self Help,2026-12-13 06:44:11.249383
-88,On a Midnight Clear,14.07,3,Add a comment,2026-12-13 06:44:11.592802
-89,Obsidian (Lux #1),14.86,2,Young Adult,2026-12-13 06:44:11.960332
-90,My Paris Kitchen: Recipes and Stories,33.37,2,Food and Drink,2026-12-13 06:44:12.295274
-91,Masks and Shadows,56.40,2,Fantasy,2026-12-13 06:44:12.641014
-92,"Mama Tried: Traditional Italian Cooking for the Screwed, Crude, Vegan, and Tattooed",14.02,4,Food and Drink,2026-12-13 06:44:12.970889
-93,"Lumberjanes, Vol. 2: Friendship to the Max (Lumberjanes #5-8)",46.91,2,Sequential Art,2026-12-13 06:44:13.301054
-94,"Lumberjanes, Vol. 1: Beware the Kitten Holy (Lumberjanes #1-4)",45.61,3,Sequential Art,2026-12-13 06:44:13.646252
-95,Lumberjanes Vol. 3: A Terrible Plan (Lumberjanes #9-12),19.92,2,Sequential Art,2026-12-13 06:44:13.992098
-96,"Layered: Baking, Building, and Styling Spectacular Cakes",40.11,1,Food and Drink,2026-12-13 06:44:14.338089
-97,Judo: Seven Steps to Black Belt (an Introductory Guide for Beginners),53.90,2,Add a comment,2026-12-13 06:44:14.670229
-98,Join,35.67,5,Science Fiction,2026-12-13 06:44:14.998202
-99,In the Country We Love: My Family Divided,22.00,4,Nonfiction,2026-12-13 06:44:15.325850
-100,Immunity: How Elie Metchnikoff Changed the Course of Modern Medicine,57.36,5,Science,2026-12-13 06:44:15.859700
-101,"I Hate Fairyland, Vol. 1: Madly Ever After (I Hate Fairyland (Compilations) #1-5)",29.17,2,Sequential Art,2026-12-13 06:44:16.190035
-102,I am a Hero Omnibus Volume 1,54.63,3,Sequential Art,2026-12-13 06:44:16.534890
-103,How to Be Miserable: 40 Strategies You Already Use,46.03,1,Self Help,2026-12-13 06:44:16.880392
-104,Her Backup Boyfriend (The Sorensen Family #1),33.97,1,Romance,2026-12-13 06:44:17.226740
-105,"Giant Days, Vol. 2 (Giant Days #5-8)",22.11,2,Sequential Art,2026-12-13 06:44:17.568864
-106,Forever and Forever: The Courtship of Henry Longfellow and Fanny Appleton,29.69,3,Historical Fiction,2026-12-13 06:44:17.942983
-107,First and First (Five Boroughs #3),15.97,4,Romance,2026-12-13 06:44:18.270216
-108,Fifty Shades Darker (Fifty Shades #2),21.96,1,Romance,2026-12-13 06:44:18.711481
-109,Everydata: The Misinformation Hidden in the Little Data You Consume Every Day,54.35,2,Nonfiction,2026-12-13 06:44:19.050522
-110,"Don't Be a Jerk: And Other Practical Advice from Dogen, Japan's Greatest Zen Master",37.97,2,Religion,2026-12-13 06:44:19.601965
-111,Danganronpa Volume 1,51.99,4,Sequential Art,2026-12-13 06:44:19.931756
-112,Crown of Midnight (Throne of Glass #2),43.29,3,Fantasy,2026-12-13 06:44:20.261216
-113,"Codename Baboushka, Volume 1: The Conclave of Death",36.72,4,Sequential Art,2026-12-13 06:44:20.614110
-114,Camp Midnight,17.08,4,Sequential Art,2026-12-13 06:44:20.941804
-115,Call the Nurse: True Stories of a Country Nurse on a Scottish Isle,29.14,5,Nonfiction,2026-12-13 06:44:21.270701
-116,Burning,28.81,3,Young Adult,2026-12-13 06:44:21.646053
-117,Bossypants,49.46,2,Default,2026-12-13 06:44:22.035106
-118,"Bitch Planet, Vol. 1: Extraordinary Machine (Bitch Planet (Collected Editions))",37.92,2,Sequential Art,2026-12-13 06:44:22.371578
-119,"Avatar: The Last Airbender: Smoke and Shadow, Part 3 (Smoke and Shadow #3)",28.09,2,Fantasy,2026-12-13 06:44:23.057022
-120,Algorithms to Live By: The Computer Science of Human Decisions,30.81,1,Nonfiction,2026-12-13 06:44:23.970541
-121,A World of Flavor: Your Gluten Free Passport,42.95,1,Default,2026-12-13 06:44:24.361308
-122,"A Piece of Sky, a Grain of Rice: A Memoir in Four Meditations",56.76,5,Default,2026-12-13 06:44:24.983880
-123,A Murder in Time,16.64,1,Mystery,2026-12-13 06:44:25.352035
-124,A Flight of Arrows (The Pathfinders #2),55.53,5,Historical Fiction,2026-12-13 06:44:25.698404
-125,A Fierce and Subtle Poison,28.13,4,Young Adult,2026-12-13 06:44:26.040046
-126,A Court of Thorns and Roses (A Court of Thorns and Roses #1),52.37,1,Fantasy,2026-12-13 06:44:26.373232
-127,(Un)Qualified: How God Uses Broken People to Do Big Things,54.00,5,Christian,2026-12-13 06:44:26.701619
-128,You Are What You Love: The Spiritual Power of Habit,21.87,4,Religion,2026-12-13 06:44:27.076240
-129,"William Shakespeare's Star Wars: Verily, A New Hope (William Shakespeare's Star Wars #4)",43.30,4,Science Fiction,2026-12-13 06:44:27.406912
-130,Tuesday Nights in 1980,21.04,2,Fiction,2026-12-13 06:44:27.734864
-131,Tracing Numbers on a Train,41.60,3,Default,2026-12-13 06:44:28.141814
-132,Throne of Glass (Throne of Glass #1),35.07,3,Fantasy,2026-12-13 06:44:28.469437
-133,Thomas Jefferson and the Tripoli Pirates: The Forgotten War That Changed American History,59.64,1,History,2026-12-13 06:44:28.800557
-134,Thirteen Reasons Why,52.72,1,Default,2026-12-13 06:44:29.154987
-135,The White Cat and the Monk: A Retelling of the Poem âPangur BÃ¡nâ,58.08,4,Childrens,2026-12-13 06:44:29.543948
-136,The Wedding Dress,24.12,1,Romance,2026-12-13 06:44:30.014156
-137,The Vacationers,42.15,4,Fiction,2026-12-13 06:44:30.746964
-138,The Third Wave: An Entrepreneurâs Vision of the Future,12.61,5,Business,2026-12-13 06:44:31.093495
-139,The Stranger,17.44,4,Philosophy,2026-12-13 06:44:31.422053
-140,The Shadow Hero (The Shadow Hero),33.14,1,Sequential Art,2026-12-13 06:44:31.966661
-141,The Secret (The Secret #1),27.37,4,Default,2026-12-13 06:44:32.338943
-142,The Regional Office Is Under Attack!,51.36,5,Fiction,2026-12-13 06:44:32.803709
-143,The Psychopath Test: A Journey Through the Madness Industry,36.00,2,Default,2026-12-13 06:44:33.133439
-144,The Project,10.65,1,Science Fiction,2026-12-13 06:44:33.465519
-145,The Power of Now: A Guide to Spiritual Enlightenment,43.54,2,Nonfiction,2026-12-13 06:44:33.794403
-146,The Omnivore's Dilemma: A Natural History of Four Meals,38.21,2,Nonfiction,2026-12-13 06:44:34.125300
-147,The Nerdy Nummies Cookbook: Sweet Treats for the Geek in All of Us,37.34,5,Food and Drink,2026-12-13 06:44:34.495808
-148,The Murder of Roger Ackroyd (Hercule Poirot #4),44.10,4,Mystery,2026-12-13 06:44:34.827570
-149,The Mistake (Off-Campus #2),43.29,3,New Adult,2026-12-13 06:44:35.157563
-150,The Matchmaker's Playbook (Wingmen Inc. #1),55.85,1,New Adult,2026-12-13 06:44:35.493865
-151,The Love and Lemons Cookbook: An Apple-to-Zucchini Celebration of Impromptu Cooking,37.60,2,Food and Drink,2026-12-13 06:44:35.848577
-152,The Long Shadow of Small Ghosts: Murder and Memory in an American City,10.97,1,Crime,2026-12-13 06:44:36.193362
-153,The Kite Runner,41.82,4,Default,2026-12-13 06:44:36.546323
-154,The House by the Lake,36.95,1,Historical Fiction,2026-12-13 06:44:36.962072
-155,The Glittering Court (The Glittering Court #1),44.28,1,Fantasy,2026-12-13 06:44:37.304688
-156,The Girl on the Train,55.02,2,Default,2026-12-13 06:44:37.651331
-157,The Genius of Birds,17.24,1,Nonfiction,2026-12-13 06:44:37.998802
-158,The Emerald Mystery,23.15,2,Default,2026-12-13 06:44:38.361686
-159,The Cookies & Cups Cookbook: 125+ sweet & savory recipes reminding you to Always Eat Dessert First,41.25,1,Food and Drink,2026-12-13 06:44:38.690448
-160,The Bridge to Consciousness: I'm Writing the Bridge Between Science and Our Old and New Beliefs.,32.00,3,Default,2026-12-13 06:44:39.407432
-161,The Artist's Way: A Spiritual Path to Higher Creativity,38.49,5,Nonfiction,2026-12-13 06:44:39.740188
-162,The Art of War,33.34,5,Default,2026-12-13 06:44:40.071249
-163,The Argonauts,10.93,2,Autobiography,2026-12-13 06:44:40.402328
-164,The 10% Entrepreneur: Live Your Startup Dream Without Quitting Your Day Job,27.55,3,Business,2026-12-13 06:44:40.749785
-165,Suddenly in Love (Lake Haven #1),55.99,2,Romance,2026-12-13 06:44:41.078041
-166,Something More Than This,16.24,4,Romance,2026-12-13 06:44:41.405615
-167,Soft Apocalypse,26.12,2,Science Fiction,2026-12-13 06:44:41.736076
-168,So You've Been Publicly Shamed,12.23,2,Nonfiction,2026-12-13 06:44:42.083535
-169,Shoe Dog: A Memoir by the Creator of NIKE,23.99,2,Business,2026-12-13 06:44:42.413198
-170,"Shobu Samurai, Project Aryoku (#3)",29.06,3,Add a comment,2026-12-13 06:44:42.758704
-171,Secrets and Lace (Fatal Hearts #1),20.27,1,Default,2026-12-13 06:44:43.102435
-172,Scarlett Epstein Hates It Here,43.55,5,Young Adult,2026-12-13 06:44:43.478055
-173,Romero and Juliet: A Tragic Tale of Love and Zombies,36.94,1,Default,2026-12-13 06:44:43.825223
-174,Redeeming Love,20.47,5,Christian Fiction,2026-12-13 06:44:44.172624
-175,Poses for Artists Volume 1 - Dynamic and Sitting Poses: An Essential Reference for Figure Drawing and the Human Form,41.06,1,Default,2026-12-13 06:44:44.511494
-176,Poems That Make Grown Women Cry,14.19,4,Poetry,2026-12-13 06:44:44.860544
-177,"Nightingale, Sing",38.28,1,Young Adult,2026-12-13 06:44:45.191747
-178,Night Sky with Exit Wounds,41.05,1,Poetry,2026-12-13 06:44:45.584229
-179,Mrs. Houdini,30.25,5,Historical Fiction,2026-12-13 06:44:45.931751
+0,A Light in the Attic,51.77,3,Poetry,2026-12-14 06:54:37.159673
+1,Tipping the Velvet,53.74,1,Historical Fiction,2026-12-14 06:54:37.426293
+2,Soumission,50.10,1,Fiction,2026-12-14 06:54:37.695036
+3,Sharp Objects,47.82,4,Mystery,2026-12-14 06:54:37.960643
+4,Sapiens: A Brief History of Humankind,54.23,5,History,2026-12-14 06:54:38.229850
+5,The Requiem Red,22.65,1,Young Adult,2026-12-14 06:54:38.499056
+6,The Dirty Little Secrets of Getting Your Dream Job,33.34,4,Business,2026-12-14 06:54:38.772382
+7,"The Coming Woman: A Novel Based on the Life of the Infamous Feminist, Victoria Woodhull",17.93,3,Default,2026-12-14 06:54:39.042569
+8,The Boys in the Boat: Nine Americans and Their Epic Quest for Gold at the 1936 Berlin Olympics,22.60,4,Default,2026-12-14 06:54:39.312464
+9,The Black Maria,52.15,1,Poetry,2026-12-14 06:54:39.589602
+10,"Starving Hearts (Triangular Trade Trilogy, #1)",13.99,2,Default,2026-12-14 06:54:39.862028
+11,Shakespeare's Sonnets,20.66,4,Poetry,2026-12-14 06:54:40.136937
+12,Set Me Free,17.46,5,Young Adult,2026-12-14 06:54:40.411342
+13,Scott Pilgrim's Precious Little Life (Scott Pilgrim #1),52.29,5,Sequential Art,2026-12-14 06:54:40.681418
+14,Rip it Up and Start Again,35.02,5,Music,2026-12-14 06:54:40.951867
+15,"Our Band Could Be Your Life: Scenes from the American Indie Underground, 1981-1991",57.25,3,Music,2026-12-14 06:54:41.222061
+16,Olio,23.88,1,Poetry,2026-12-14 06:54:41.491858
+17,Mesaerion: The Best Science Fiction Stories 1800-1849,37.59,1,Science Fiction,2026-12-14 06:54:41.762572
+18,Libertarianism for Beginners,51.33,2,Politics,2026-12-14 06:54:42.045297
+19,It's Only the Himalayas,45.17,2,Travel,2026-12-14 06:54:42.317873
+20,In Her Wake,12.84,1,Thriller,2026-12-14 06:54:42.679263
+21,How Music Works,37.32,2,Music,2026-12-14 06:54:42.948757
+22,"Foolproof Preserving: A Guide to Small Batch Jams, Jellies, Pickles, Condiments, and More: A Foolproof Guide to Making Small Batch Jams, Jellies, Pickles, Condiments, and More",30.52,3,Food and Drink,2026-12-14 06:54:43.219479
+23,Chase Me (Paris Nights #2),25.27,5,Romance,2026-12-14 06:54:43.489521
+24,Black Dust,34.53,5,Romance,2026-12-14 06:54:43.763224
+25,Birdsong: A Story in Pictures,54.64,3,Childrens,2026-12-14 06:54:44.057580
+26,America's Cradle of Quarterbacks: Western Pennsylvania's Football Factory from Johnny Unitas to Joe Montana,22.50,3,Default,2026-12-14 06:54:44.331561
+27,Aladdin and His Wonderful Lamp,53.13,3,Default,2026-12-14 06:54:44.602046
+28,Worlds Elsewhere: Journeys Around Shakespeareâs Globe,40.30,5,Nonfiction,2026-12-14 06:54:44.871502
+29,Wall and Piece,44.18,4,Art,2026-12-14 06:54:45.142666
+30,The Four Agreements: A Practical Guide to Personal Freedom,17.66,5,Spirituality,2026-12-14 06:54:45.411750
+31,The Five Love Languages: How to Express Heartfelt Commitment to Your Mate,31.05,3,Nonfiction,2026-12-14 06:54:45.682625
+32,The Elephant Tree,23.82,5,Thriller,2026-12-14 06:54:45.951890
+33,The Bear and the Piano,36.89,1,Childrens,2026-12-14 06:54:46.225503
+34,Sophie's World,15.94,5,Philosophy,2026-12-14 06:54:46.499812
+35,Penny Maybe,33.29,3,Default,2026-12-14 06:54:46.768545
+36,Maude (1883-1993):She Grew Up with the country,18.02,2,Default,2026-12-14 06:54:47.038856
+37,"In a Dark, Dark Wood",19.63,1,Mystery,2026-12-14 06:54:47.310241
+38,Behind Closed Doors,52.22,4,Thriller,2026-12-14 06:54:47.581445
+39,You can't bury them all: Poems,33.63,2,Poetry,2026-12-14 06:54:47.851553
+40,Slow States of Collapse: Poems,57.31,3,Poetry,2026-12-14 06:54:48.216868
+41,Reasons to Stay Alive,26.41,2,Nonfiction,2026-12-14 06:54:48.487211
+42,Private Paris (Private #10),47.61,5,Fiction,2026-12-14 06:54:48.757725
+43,#HigherSelfie: Wake Up Your Life. Free Your Soul. Find Your Tribe.,23.11,5,Nonfiction,2026-12-14 06:54:49.031988
+44,Without Borders (Wanderlove #1),45.07,2,New Adult,2026-12-14 06:54:49.302589
+45,When We Collided,31.77,1,Contemporary,2026-12-14 06:54:49.571837
+46,"We Love You, Charlie Freeman",50.27,5,Fiction,2026-12-14 06:54:49.843657
+47,Untitled Collection: Sabbath Poems 2014,14.27,4,Poetry,2026-12-14 06:54:50.114668
+48,"Unseen City: The Majesty of Pigeons, the Discreet Charm of Snails & Other Wonders of the Urban Wilderness",44.18,4,Nonfiction,2026-12-14 06:54:50.387238
+49,Unicorn Tracks,18.78,3,Fantasy,2026-12-14 06:54:50.658497
+50,"Unbound: How Eight Technologies Made Us Human, Transformed Society, and Brought Our World to the Brink",25.52,1,History,2026-12-14 06:54:50.927649
+51,Tsubasa: WoRLD CHRoNiCLE 2 (Tsubasa WoRLD CHRoNiCLE #2),16.28,1,Sequential Art,2026-12-14 06:54:51.197624
+52,Throwing Rocks at the Google Bus: How Growth Became the Enemy of Prosperity,31.12,3,Nonfiction,2026-12-14 06:54:51.469017
+53,This One Summer,19.49,4,Sequential Art,2026-12-14 06:54:51.739555
+54,Thirst,17.27,5,Fiction,2026-12-14 06:54:52.009759
+55,The Torch Is Passed: A Harding Family Story,19.09,1,Add a comment,2026-12-14 06:54:52.280686
+56,The Secret of Dreadwillow Carse,56.13,1,Childrens,2026-12-14 06:54:52.547779
+57,"The Pioneer Woman Cooks: Dinnertime: Comfort Classics, Freezer Food, 16-Minute Meals, and Other Delicious Ways to Solve Supper!",56.41,1,Food and Drink,2026-12-14 06:54:52.817940
+58,The Past Never Ends,56.50,4,Mystery,2026-12-14 06:54:53.088854
+59,The Natural History of Us (The Fine Art of Pretending #2),45.22,3,Young Adult,2026-12-14 06:54:53.359664
+60,The Nameless City (The Nameless City #1),38.16,4,Sequential Art,2026-12-14 06:54:53.720982
+61,The Murder That Never Was (Forensic Instincts #5),54.11,3,Fiction,2026-12-14 06:54:54.000578
+62,The Most Perfect Thing: Inside (and Outside) a Bird's Egg,42.96,4,Science,2026-12-14 06:54:54.269525
+63,"The Mindfulness and Acceptance Workbook for Anxiety: A Guide to Breaking Free from Anxiety, Phobias, and Worry Using Acceptance and Commitment Therapy",23.89,4,Add a comment,2026-12-14 06:54:54.538737
+64,The Life-Changing Magic of Tidying Up: The Japanese Art of Decluttering and Organizing,16.77,3,Nonfiction,2026-12-14 06:54:54.811773
+65,"The Inefficiency Assassin: Time Management Tactics for Working Smarter, Not Longer",20.59,5,Default,2026-12-14 06:54:55.091647
+66,The Gutsy Girl: Escapades for Your Life of Epic Adventure,37.13,1,Nonfiction,2026-12-14 06:54:55.362591
+67,The Electric Pencil: Drawings from Inside State Hospital No. 3,56.06,1,Nonfiction,2026-12-14 06:54:55.633451
+68,The Death of Humanity: and the Case for Life,58.11,4,Philosophy,2026-12-14 06:54:55.903821
+69,"The Bulletproof Diet: Lose up to a Pound a Day, Reclaim Energy and Focus, Upgrade Your Life",49.05,3,Health,2026-12-14 06:54:56.203758
+70,The Art Forger,40.76,3,Add a comment,2026-12-14 06:54:56.475086
+71,The Age of Genius: The Seventeenth Century and the Birth of the Modern Mind,19.73,1,History,2026-12-14 06:54:56.744998
+72,The Activist's Tao Te Ching: Ancient Advice for a Modern Revolution,32.24,5,Spirituality,2026-12-14 06:54:57.015169
+73,Spark Joy: An Illustrated Master Class on the Art of Organizing and Tidying Up,41.83,4,Nonfiction,2026-12-14 06:54:57.285138
+74,Soul Reader,39.58,2,Default,2026-12-14 06:54:57.555741
+75,Security,39.25,2,Horror,2026-12-14 06:54:57.830316
+76,"Saga, Volume 6 (Saga (Collected Editions) #6)",25.02,3,Fantasy,2026-12-14 06:54:58.099152
+77,"Saga, Volume 5 (Saga (Collected Editions) #5)",51.04,2,Sequential Art,2026-12-14 06:54:58.372189
+78,Reskilling America: Learning to Labor in the Twenty-First Century,19.83,2,Nonfiction,2026-12-14 06:54:58.651916
+79,"Rat Queens, Vol. 3: Demons (Rat Queens (Collected Editions) #11-15)",50.40,3,Sequential Art,2026-12-14 06:54:58.925369
+80,"Princess Jellyfish 2-in-1 Omnibus, Vol. 01 (Princess Jellyfish 2-in-1 Omnibus #1)",13.61,5,Sequential Art,2026-12-14 06:54:59.287266
+81,Princess Between Worlds (Wide-Awake Princess #5),13.34,5,Fantasy,2026-12-14 06:54:59.555882
+82,"Pop Gun War, Volume 1: Gift",18.97,1,Sequential Art,2026-12-14 06:54:59.830552
+83,"Political Suicide: Missteps, Peccadilloes, Bad Calls, Backroom Hijinx, Sordid Pasts, Rotten Breaks, and Just Plain Dumb Mistakes in the Annals of American Politics",36.28,2,History,2026-12-14 06:55:00.102750
+84,Patience,10.16,3,Sequential Art,2026-12-14 06:55:00.373218
+85,"Outcast, Vol. 1: A Darkness Surrounds Him (Outcast #1)",15.44,4,Sequential Art,2026-12-14 06:55:00.644667
+86,orange: The Complete Collection 1 (orange: The Complete Collection #1),48.41,1,Sequential Art,2026-12-14 06:55:00.912498
+87,Online Marketing for Busy Authors: A Step-By-Step Guide,46.35,1,Self Help,2026-12-14 06:55:01.186236
+88,On a Midnight Clear,14.07,3,Add a comment,2026-12-14 06:55:01.456937
+89,Obsidian (Lux #1),14.86,2,Young Adult,2026-12-14 06:55:01.726068
+90,My Paris Kitchen: Recipes and Stories,33.37,2,Food and Drink,2026-12-14 06:55:01.999786
+91,Masks and Shadows,56.40,2,Fantasy,2026-12-14 06:55:02.274107
+92,"Mama Tried: Traditional Italian Cooking for the Screwed, Crude, Vegan, and Tattooed",14.02,4,Food and Drink,2026-12-14 06:55:02.544637
+93,"Lumberjanes, Vol. 2: Friendship to the Max (Lumberjanes #5-8)",46.91,2,Sequential Art,2026-12-14 06:55:02.815985
+94,"Lumberjanes, Vol. 1: Beware the Kitten Holy (Lumberjanes #1-4)",45.61,3,Sequential Art,2026-12-14 06:55:03.087973
+95,Lumberjanes Vol. 3: A Terrible Plan (Lumberjanes #9-12),19.92,2,Sequential Art,2026-12-14 06:55:03.362169
+96,"Layered: Baking, Building, and Styling Spectacular Cakes",40.11,1,Food and Drink,2026-12-14 06:55:03.632523
+97,Judo: Seven Steps to Black Belt (an Introductory Guide for Beginners),53.90,2,Add a comment,2026-12-14 06:55:03.903636
+98,Join,35.67,5,Science Fiction,2026-12-14 06:55:04.176434
+99,In the Country We Love: My Family Divided,22.00,4,Nonfiction,2026-12-14 06:55:04.446790
+100,Immunity: How Elie Metchnikoff Changed the Course of Modern Medicine,57.36,5,Science,2026-12-14 06:55:04.811719
+101,"I Hate Fairyland, Vol. 1: Madly Ever After (I Hate Fairyland (Compilations) #1-5)",29.17,2,Sequential Art,2026-12-14 06:55:05.082397
+102,I am a Hero Omnibus Volume 1,54.63,3,Sequential Art,2026-12-14 06:55:05.353086
+103,How to Be Miserable: 40 Strategies You Already Use,46.03,1,Self Help,2026-12-14 06:55:05.624050
+104,Her Backup Boyfriend (The Sorensen Family #1),33.97,1,Romance,2026-12-14 06:55:05.896198
+105,"Giant Days, Vol. 2 (Giant Days #5-8)",22.11,2,Sequential Art,2026-12-14 06:55:06.167575
+106,Forever and Forever: The Courtship of Henry Longfellow and Fanny Appleton,29.69,3,Historical Fiction,2026-12-14 06:55:06.439670
+107,First and First (Five Boroughs #3),15.97,4,Romance,2026-12-14 06:55:06.709918
+108,Fifty Shades Darker (Fifty Shades #2),21.96,1,Romance,2026-12-14 06:55:06.979856
+109,Everydata: The Misinformation Hidden in the Little Data You Consume Every Day,54.35,2,Nonfiction,2026-12-14 06:55:07.250678
+110,"Don't Be a Jerk: And Other Practical Advice from Dogen, Japan's Greatest Zen Master",37.97,2,Religion,2026-12-14 06:55:07.523440
+111,Danganronpa Volume 1,51.99,4,Sequential Art,2026-12-14 06:55:07.792910
+112,Crown of Midnight (Throne of Glass #2),43.29,3,Fantasy,2026-12-14 06:55:08.060192
+113,"Codename Baboushka, Volume 1: The Conclave of Death",36.72,4,Sequential Art,2026-12-14 06:55:08.354483
+114,Camp Midnight,17.08,4,Sequential Art,2026-12-14 06:55:08.625113
+115,Call the Nurse: True Stories of a Country Nurse on a Scottish Isle,29.14,5,Nonfiction,2026-12-14 06:55:08.895034
+116,Burning,28.81,3,Young Adult,2026-12-14 06:55:09.164489
+117,Bossypants,49.46,2,Default,2026-12-14 06:55:09.434675
+118,"Bitch Planet, Vol. 1: Extraordinary Machine (Bitch Planet (Collected Editions))",37.92,2,Sequential Art,2026-12-14 06:55:09.707451
+119,"Avatar: The Last Airbender: Smoke and Shadow, Part 3 (Smoke and Shadow #3)",28.09,2,Fantasy,2026-12-14 06:55:09.979492
+120,Algorithms to Live By: The Computer Science of Human Decisions,30.81,1,Nonfiction,2026-12-14 06:55:10.340157
+121,A World of Flavor: Your Gluten Free Passport,42.95,1,Default,2026-12-14 06:55:10.612791
+122,"A Piece of Sky, a Grain of Rice: A Memoir in Four Meditations",56.76,5,Default,2026-12-14 06:55:10.881174
+123,A Murder in Time,16.64,1,Mystery,2026-12-14 06:55:11.150551
+124,A Flight of Arrows (The Pathfinders #2),55.53,5,Historical Fiction,2026-12-14 06:55:11.421160
+125,A Fierce and Subtle Poison,28.13,4,Young Adult,2026-12-14 06:55:11.697183
+126,A Court of Thorns and Roses (A Court of Thorns and Roses #1),52.37,1,Fantasy,2026-12-14 06:55:11.969298
+127,(Un)Qualified: How God Uses Broken People to Do Big Things,54.00,5,Christian,2026-12-14 06:55:12.254712
+128,You Are What You Love: The Spiritual Power of Habit,21.87,4,Religion,2026-12-14 06:55:12.526753
+129,"William Shakespeare's Star Wars: Verily, A New Hope (William Shakespeare's Star Wars #4)",43.30,4,Science Fiction,2026-12-14 06:55:12.805359
+130,Tuesday Nights in 1980,21.04,2,Fiction,2026-12-14 06:55:13.079251
+131,Tracing Numbers on a Train,41.60,3,Default,2026-12-14 06:55:13.348584
+132,Throne of Glass (Throne of Glass #1),35.07,3,Fantasy,2026-12-14 06:55:13.618529
+133,Thomas Jefferson and the Tripoli Pirates: The Forgotten War That Changed American History,59.64,1,History,2026-12-14 06:55:13.890244
+134,Thirteen Reasons Why,52.72,1,Default,2026-12-14 06:55:14.163569
+135,The White Cat and the Monk: A Retelling of the Poem âPangur BÃ¡nâ,58.08,4,Childrens,2026-12-14 06:55:14.435727
+136,The Wedding Dress,24.12,1,Romance,2026-12-14 06:55:14.707857
+137,The Vacationers,42.15,4,Fiction,2026-12-14 06:55:14.977968
+138,The Third Wave: An Entrepreneurâs Vision of the Future,12.61,5,Business,2026-12-14 06:55:15.248942
+139,The Stranger,17.44,4,Philosophy,2026-12-14 06:55:15.517396
+140,The Shadow Hero (The Shadow Hero),33.14,1,Sequential Art,2026-12-14 06:55:15.880933
+141,The Secret (The Secret #1),27.37,4,Default,2026-12-14 06:55:16.150860
+142,The Regional Office Is Under Attack!,51.36,5,Fiction,2026-12-14 06:55:16.420919
+143,The Psychopath Test: A Journey Through the Madness Industry,36.00,2,Default,2026-12-14 06:55:16.691140
+144,The Project,10.65,1,Science Fiction,2026-12-14 06:55:16.963323
+145,The Power of Now: A Guide to Spiritual Enlightenment,43.54,2,Nonfiction,2026-12-14 06:55:17.234172
+146,The Omnivore's Dilemma: A Natural History of Four Meals,38.21,2,Nonfiction,2026-12-14 06:55:17.506174
+147,The Nerdy Nummies Cookbook: Sweet Treats for the Geek in All of Us,37.34,5,Food and Drink,2026-12-14 06:55:17.776534
+148,The Murder of Roger Ackroyd (Hercule Poirot #4),44.10,4,Mystery,2026-12-14 06:55:18.050571
+149,The Mistake (Off-Campus #2),43.29,3,New Adult,2026-12-14 06:55:18.320764
+150,The Matchmaker's Playbook (Wingmen Inc. #1),55.85,1,New Adult,2026-12-14 06:55:18.593100
+151,The Love and Lemons Cookbook: An Apple-to-Zucchini Celebration of Impromptu Cooking,37.60,2,Food and Drink,2026-12-14 06:55:18.862439
+152,The Long Shadow of Small Ghosts: Murder and Memory in an American City,10.97,1,Crime,2026-12-14 06:55:19.131976
+153,The Kite Runner,41.82,4,Default,2026-12-14 06:55:19.403328
+154,The House by the Lake,36.95,1,Historical Fiction,2026-12-14 06:55:19.673784
+155,The Glittering Court (The Glittering Court #1),44.28,1,Fantasy,2026-12-14 06:55:19.945738
+156,The Girl on the Train,55.02,2,Default,2026-12-14 06:55:20.216603
+157,The Genius of Birds,17.24,1,Nonfiction,2026-12-14 06:55:20.487087
+158,The Emerald Mystery,23.15,2,Default,2026-12-14 06:55:20.785004
+159,The Cookies & Cups Cookbook: 125+ sweet & savory recipes reminding you to Always Eat Dessert First,41.25,1,Food and Drink,2026-12-14 06:55:21.057779
+160,The Bridge to Consciousness: I'm Writing the Bridge Between Science and Our Old and New Beliefs.,32.00,3,Default,2026-12-14 06:55:21.427204
+161,The Artist's Way: A Spiritual Path to Higher Creativity,38.49,5,Nonfiction,2026-12-14 06:55:21.697832
+162,The Art of War,33.34,5,Default,2026-12-14 06:55:21.969079
+163,The Argonauts,10.93,2,Autobiography,2026-12-14 06:55:22.238914
+164,The 10% Entrepreneur: Live Your Startup Dream Without Quitting Your Day Job,27.55,3,Business,2026-12-14 06:55:22.507937
+165,Suddenly in Love (Lake Haven #1),55.99,2,Romance,2026-12-14 06:55:22.779062
+166,Something More Than This,16.24,4,Romance,2026-12-14 06:55:23.051237
+167,Soft Apocalypse,26.12,2,Science Fiction,2026-12-14 06:55:23.322674
+168,So You've Been Publicly Shamed,12.23,2,Nonfiction,2026-12-14 06:55:23.593303
+169,Shoe Dog: A Memoir by the Creator of NIKE,23.99,2,Business,2026-12-14 06:55:23.862757
+170,"Shobu Samurai, Project Aryoku (#3)",29.06,3,Add a comment,2026-12-14 06:55:24.134843
+171,Secrets and Lace (Fatal Hearts #1),20.27,1,Default,2026-12-14 06:55:24.405197
+172,Scarlett Epstein Hates It Here,43.55,5,Young Adult,2026-12-14 06:55:24.677829
+173,Romero and Juliet: A Tragic Tale of Love and Zombies,36.94,1,Default,2026-12-14 06:55:24.948194
+174,Redeeming Love,20.47,5,Christian Fiction,2026-12-14 06:55:25.222240
+175,Poses for Artists Volume 1 - Dynamic and Sitting Poses: An Essential Reference for Figure Drawing and the Human Form,41.06,1,Default,2026-12-14 06:55:25.494985
+176,Poems That Make Grown Women Cry,14.19,4,Poetry,2026-12-14 06:55:25.765607
+177,"Nightingale, Sing",38.28,1,Young Adult,2026-12-14 06:55:26.035692
+178,Night Sky with Exit Wounds,41.05,1,Poetry,2026-12-14 06:55:26.305170
+179,Mrs. Houdini,30.25,5,Historical Fiction,2026-12-14 06:55:26.575255
